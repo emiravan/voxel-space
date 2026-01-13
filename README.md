@@ -44,26 +44,3 @@ make run
 ```
 
 ---
-
-## 🔧 Troubleshooting
-
-### macOS Note
-
-If you receive a `GL/glew.h` missing error, ensure you include the include/lib paths in your compiler flags:
-
-```bash
--I/opt/homebrew/include -L/opt/homebrew/lib
-
-```
-
-### VS Code Note
-
-If you're using VS Code and the editor doesn't recognize **SDL2**, press `cmd+shift+p` and select `C/C++: Edit Configurations (JSON)`, then add the following to your `includePath`:
-
-```json
-"includePath": [
-    "${workspaceFolder}/**",
-    "/opt/homebrew/include/SDL2"
-]
-
-```
